@@ -1,0 +1,7 @@
+title: "Joshua Lee — DSC 180A Methodology Assignment 4 (Task 2)"
+description: "Barebones Jekyll site for MA4 Part 2"
+theme: jekyll-theme-cayman
+
+markdown: kramdown
+kramdown:
+  input: GFM
